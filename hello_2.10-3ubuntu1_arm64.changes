@@ -1,0 +1,36 @@
+Format: 1.8
+Date: Sun, 22 Mar 2026 17:03:03 +0800
+Source: hello
+Binary: hello
+Built-For-Profiles: noudeb
+Architecture: source arm64
+Version: 2.10-3ubuntu1
+Distribution: UNRELEASED
+Urgency: medium
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Changed-By: Yenting Chia <fhsi5794@gmail.com>
+Description:
+ hello      - example package based on GNU hello
+Changes:
+ hello (2.10-3ubuntu1) UNRELEASED; urgency=medium
+ .
+   * Added testing.sh and postinst message for Canonical take home test
+Checksums-Sha1:
+ 9267ce14b0f9a65b6f705824ce1cf4208ab2b3bf 1290 hello_2.10-3ubuntu1.dsc
+ 7a43ab77e4cfc9c1481d1e9295db44997d213750 13624 hello_2.10-3ubuntu1.debian.tar.xz
+ 9598b1eb837396e5f6c24ab92b328b094960f4a8 24690 hello-dbgsym_2.10-3ubuntu1_arm64.ddeb
+ f566f326e0ed1695f79f3b1d90ddc3fb8451a35a 6887 hello_2.10-3ubuntu1_arm64.buildinfo
+ 70f789948439d1213ebd2b7440cbd43a356e9dd6 48534 hello_2.10-3ubuntu1_arm64.deb
+Checksums-Sha256:
+ 9c974f3d0247c7fecee2e85d6172a05a1a58aa04bd40f1ffbed53984bb067938 1290 hello_2.10-3ubuntu1.dsc
+ e91a2041e4408bb7a12008aecb4bb33b4d9bc799443924e027d258815c2dda4f 13624 hello_2.10-3ubuntu1.debian.tar.xz
+ ec48bff2912424fd5bf4194d400c25e4dba0ace4153f0b81b62fc1cbd29b1225 24690 hello-dbgsym_2.10-3ubuntu1_arm64.ddeb
+ de1e3b107db6f961162a7e6e2979f11c4853850deb31d859a46c39a0999d9953 6887 hello_2.10-3ubuntu1_arm64.buildinfo
+ 1f99faf73ec22540d75a3ad1800f44c3ef44f58aafdf4593853f639b3a4991c2 48534 hello_2.10-3ubuntu1_arm64.deb
+Files:
+ 3ffdbb4e77fa5920355b9d6f90e8a115 1290 devel optional hello_2.10-3ubuntu1.dsc
+ f32589411bf85af5b80b27b8722d6ca0 13624 devel optional hello_2.10-3ubuntu1.debian.tar.xz
+ a467478f9d8a0241aa47abc9dadc1c5c 24690 debug optional hello-dbgsym_2.10-3ubuntu1_arm64.ddeb
+ c61ed46886d8a87c18d1b6149bcebb7a 6887 devel optional hello_2.10-3ubuntu1_arm64.buildinfo
+ 8d53d7d90a397f61d2009f9921832b51 48534 devel optional hello_2.10-3ubuntu1_arm64.deb
+Original-Maintainer: Santiago Vila <sanvila@debian.org>

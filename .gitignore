@@ -1,0 +1,9 @@
+*.substvars
+*.log
+*.debhelper
+files
+hello
+hello.debhelper.log
+debian/.debhelper/
+debian/hello/
+debian/files
